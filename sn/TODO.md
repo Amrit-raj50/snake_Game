@@ -1,0 +1,5 @@
+- [x] Add snakeBody array and initialize with head
+- [x] Modify keydown event to update all snake segments' positions
+- [x] Integrate checkCollision function with fixes
+- [x] Append new parts to DOM on eat
+- [ ] Test snake growth and movement
